@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre Itália e Espanha</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+<main>
+    <!-- INÍCIO -->
+    <div class="passo ativo" id="passo-0">
+        <img src="g.jpg" alt="Praça em Roma ao amanhecer">
+        <p class="texto">
+            Roma desperta sob uma luz dourada. Você está sozinho na Piazza Navona com uma mochila leve e um bilhete em aberto.
+            A Itália ainda guarda segredos, mas a Espanha chama do outro lado do Mediterrâneo.
+            O que você faz?
+        </p>
+        <div class="botoes">
+            <button class="btn-proximo" data-proximo="1">Permanecer na Itália por mais alguns dias</button>
+            <button class="btn-proximo" data-proximo="2">Partir imediatamente para a Espanha</button>
+        </div>
+    </div>
+
+    <!-- PERMANECER NA ITÁLIA -->
+    <div class="passo" id="passo-1">
+        <p class="texto">
+            Você decide estender a estadia. Em Florença, o Arno brilha ao entardecer.
+            Um local te conta sobre um trem noturno pouco conhecido que liga a Toscana a Barcelona —
+            e sobre um festival de arte contemporânea em Valência que começa em dois dias.
+        </p>
+        <div class="botoes">
+            <button class="btn-proximo" data-proximo="3">Pegar o trem noturno</button>
+            <button class="btn-proximo" data-proximo="4">Voar direto para Valência</button>
+        </div>
+    </div>
+
+    <!-- PARTIR PARA ESPANHA -->
+    <div class="passo" id="passo-2">
+        <p class="texto">
+            No aeroporto de Fiumicino você encontra dois caminhos:
+            um voo barato para Barcelona com escala em Madri, ou um ferry lento e pitoresco que parte de Gênova.
+        </p>
+        <div class="botoes">
+            <button class="btn-proximo" data-proximo="5">Escolher o voo com escala</button>
+            <button class="btn-proximo" data-proximo="6">Embarcar no ferry</button>
+        </div>
+    </div>
+
+    <!-- TREM NOTURNO -->
+    <div class="passo" id="passo-3">
+        <p class="texto">
+            O trem corta a noite. Você compartilha o vagão com uma fotógrafa catalã
+            que te convida para um jantar improvisado em Barcelona ou para explorar as ruínas de Tarragona.
+        </p>
+        <div class="botoes">
+            <button class="btn-proximo" data-proximo="7">Ir direto a Barcelona</button>
+            <button class="btn-proximo" data-proximo="8">Descer em Tarragona</button>
+        </div>
+    </div>
+
+    <!-- VOO PARA VALÊNCIA -->
+    <div class="passo" id="passo-4">
+        <p class="texto">
+            Em Valência o ar cheira a laranja e a mar. O festival já começou.
+            Você pode se perder nas instalações de arte ou seguir o fluxo até a Ciudad de las Artes.
+        </p>
+        <div class="botoes">
+            <button class="btn-proximo" data-proximo="9">Mergulhar no festival</button>
+            <button class="btn-proximo" data-proximo="7">Ir à Ciudad de las Artes</button>
+        </div>
+    </div>
+
+    <!-- VOO COM ESCALA -->
+    <div class="passo" id="passo-5">
+        <p class="texto">
+            Em Madri a conexão atrasa. Você tem algumas horas livres.
+            O Parque do Retiro ou o Mercado de San Miguel?
+        </p>
+        <div class="botoes">
+            <button class="btn-proximo" data-proximo="8">Parque do Retiro</button>
+            <button class="btn-proximo" data-proximo="9">Mercado de San Miguel</button>
+        </div>
+    </div>
+
+    <!-- FERRY -->
+    <div class="passo" id="passo-6">
+        <p class="texto">
+            O ferry balança suavemente. No convés você conhece um casal de Sevilha
+            que te conta sobre um caminho secreto pelas colinas da Andaluzia até Granada.
+        </p>
+        <div class="botoes">
+            <button class="btn-proximo" data-proximo="10">Aceitar o convite para Granada</button>
+            <button class="btn-proximo" data-proximo="7">Desembarcar em Barcelona como planejado</button>
+        </div>
+    </div>
+
+    <!-- BARCELONA / CIUDAD -->
+    <div class="passo" id="passo-7">
+        <p class="texto">
+            Barcelona te recebe com suas cores e ruídos. Você sobe o Montjuïc ao pôr do sol
+            e sente que a viagem encontrou seu ritmo.
+            Ainda resta uma última escolha.
+        </p>
+        <div class="botoes">
+            <button class="btn-proximo" data-proximo="8">Ficar mais uma noite e explorar o Bairro Gótico</button>
+            <button class="btn-proximo" data-proximo="9">Seguir para a costa, em direção a Sitges</button>
+        </div>
+    </div>
+
+    <!-- FINAL BOM -->
+    <div class="passo" id="passo-8">
+        <img src="a.jpg" alt="Terraço em Barcelona ao entardecer">
+        <p class="texto">
+            Você encontra um terraço escondido com vista para o mar.
+            O vinho é local, a conversa é leve e o tempo parece ter parado.
+            A viagem se completa em silêncio e luz dourada.
+            <span class="fim">FIM — Viagem perfeita</span>
+        </p>
+    </div>
+
+    <!-- FINAL NEUTRO -->
+    <div class="passo" id="passo-9">
+        <img src="s.jpg" alt="Estação de trem ao entardecer">
+        <p class="texto">
+            Você chega a um lugar bonito, mas algo ficou incompleto.
+            As fotos são boas, as histórias também, porém a sensação de pressa ainda acompanha.
+            A viagem termina com um gosto agridoce.
+            <span class="fim">FIM — Viagem incompleta</span>
+        </p>
+    </div>
+
+    <!-- FINAL RUIM -->
+    <div class="passo" id="passo-10">
+        <img src="d.jpg" alt="Estrada vazia sob chuva">
+        <p class="texto">
+            O caminho se perde. Atrasos, mal-entendidos e cansaço se acumulam.
+            Você termina a jornada em uma estação deserta, com a mochila mais pesada
+            e a certeza de que algumas decisões mudam tudo.
+            <span class="fim">FIM — Viagem perdida</span>
+        </p>
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
